@@ -20,7 +20,7 @@
 2.  The bot should move at least 2m stably carrying the load.
 3.  The Load on the bot has be stable.
 4.  The bot has to take the main power input from a battery.
-5.  Should run continuously for at least for 60 minutes once completely charged.
+5.  The bot should run continuously for at least for 60 minutes once completely charged.
 6.  The battery should last at least for 2 years.
 7.  Should indicate when battery charge is low.
 8.  The bot has to give indication of other parameters.
