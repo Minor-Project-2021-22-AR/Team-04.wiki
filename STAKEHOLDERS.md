@@ -2,18 +2,22 @@
 ###
 * Team members
 * Teachers
-* Investors
-* Vendors
-* Customers
-* End users
-* Advertisers
+* Students
+* Manufacturers
 * Project manager
 * Product testers
 * Consultants
-* Manufacturers
+* Investors
+* Advertisers
+* Sponsors
 * Suppliers
+* Vendors
 * Sellers
 * Buyers
+* Customers
+* End users
+
+
 
 ## STAKEHOLDER NEEDS
 1.  The bot should to carry a small payload.
