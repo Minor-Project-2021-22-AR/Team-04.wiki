@@ -35,3 +35,53 @@
 13. There should be ease in assembly and disassembly of the bot.
 14. The parts should be easily replaceable and repairable. 
 15. It should be safe to use.
+
+##STAKEHOLDER REQUIREMENTS
+
+1. Should be able to balance by itself
+2. Should travel in both forward and reverse
+3. Detect the obstacles
+4. Avoid Obstacle 
+5. good battery life
+6. Simple UI/UX
+7. Should be compact
+8. Mobile app support
+9. should have an interactive display
+10. Low power consumption
+11. Easy to assemble and disassemble
+12. Easy to repair
+13. Faster time response
+14. Lightweight
+15. Easy to clean
+16. Good aesthetic design
+17. Fast charging
+18. Work within the motor capacity
+19. Easily swappable parts
+20. It should have wireless connectivity
+21. User Guide/Tutorial
+22. It should have a higher load capacity
+23. Sound Indicators
+
+##CONVERSION OF STAKEHOLDERS REQUIREMENTS INTO TECHNICAL REQUIREMENTS
+| Technical Requirements  | Operational values/ devices |
+| ------------- | ------------- |
+| Obstacle avoidance  | - |
+| Progress information  | - |
+| Easily Programmable  | -  |
+| Mobile app support  | -  |
+| Remote Control  | -  |
+| Voice recognition support  |  -  |
+| Measure the load  | - |
+| Adapting to the surrounding  | - |
+| Weight balancing  | -  |
+| User alarms  | -  |
+| Remote Control  | -  |
+| Adaptability to various loads  |  -  |
+| Wheels | - |
+| Battery | - |
+| Controller | - |
+| Motors | - |
+| Drivers | - |
+| Connecting rod | - |
+| Board for circuit | - |
+
