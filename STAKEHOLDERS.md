@@ -16,15 +16,15 @@
 * Buyers
 
 ## STAKEHOLDER NEEDS
-1. Has to carry a small payload.
-2. Has to move at least 2 m stably carrying the load.
-3. The Load on the bot has be stable.
-4. Has to take the main power input from a battery.
-5. Should run continuously for at least for 60 minutes once completely charged.
-6. The battery should last at least for 2 years.
-7. Should indicate when battery charge is low.
-8. Has to give indication of other parameters.
-9. It Should be modular.
+1.  The bot should to carry a small payload.
+2.  The bot should move at least 2m stably carrying the load.
+3.  The Load on the bot has be stable.
+4.  The bot has to take the main power input from a battery.
+5.  Should run continuously for at least for 60 minutes once completely charged.
+6.  The battery should last at least for 2 years.
+7.  Should indicate when battery charge is low.
+8.  The bot has to give indication of other parameters.
+9.  It Should be modular.
 10. It should be safe to use by the students and teachers.
 11. The bot should be durable.
 12. The bot should be cost-effective.
