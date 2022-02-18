@@ -1,4 +1,4 @@
-# STAKEHOLDERS
+##  STAKEHOLDERS
 ###
 * Team members
 * Teachers
@@ -10,7 +10,7 @@
 * Project manager
 * Product testers
 * Consultants
-* manufacturers
+* Manufacturers
 * Suppliers
 * Sellers
 * Buyers
