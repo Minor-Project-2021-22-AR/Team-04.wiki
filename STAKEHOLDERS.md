@@ -65,23 +65,16 @@
 ## CONVERSION OF STAKEHOLDERS REQUIREMENTS INTO TECHNICAL REQUIREMENTS
 | Technical Requirements  | Operational values/ devices |
 | ------------- | ------------- |
-| Obstacle avoidance  | - |
-| Progress information  | - |
-| Easily Programmable  | -  |
-| Mobile app support  | -  |
-| Remote Control  | -  |
-| Voice recognition support  |  -  |
-| Measure the load  | - |
-| Adapting to the surrounding  | - |
-| Weight balancing  | -  |
-| User alarms  | -  |
-| Remote Control  | -  |
-| Adaptability to various loads  |  -  |
+| Obstacle avoidance  | Ultrasound Sensor |
+| Mobile app support  | Android App |
+| Voice recognition support  |  Pi Microphone Module  |
+| Measure the load  | Load Sensor |
+| Balancing  | Gyro  |
+| User alarms  | Buzzer  |
 | Wheels | - |
-| Battery | - |
-| Controller | - |
-| Motors | - |
-| Drivers | - |
-| Connecting rod | - |
-| Board for circuit | - |
+| Battery | 6s LiPo |
+| Controller | Raspberry Pi3 |
+| Motors | NEMA 17 |
+| Drivers | CNC Drive |
+
 
