@@ -36,7 +36,7 @@
 14. The parts should be easily replaceable and repairable. 
 15. It should be safe to use.
 
-##STAKEHOLDER REQUIREMENTS
+## STAKEHOLDER REQUIREMENTS
 
 1. Should be able to balance by itself
 2. Should travel in both forward and reverse
@@ -62,7 +62,7 @@
 22. It should have a higher load capacity
 23. Sound Indicators
 
-##CONVERSION OF STAKEHOLDERS REQUIREMENTS INTO TECHNICAL REQUIREMENTS
+## CONVERSION OF STAKEHOLDERS REQUIREMENTS INTO TECHNICAL REQUIREMENTS
 | Technical Requirements  | Operational values/ devices |
 | ------------- | ------------- |
 | Obstacle avoidance  | - |
