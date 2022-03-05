@@ -5,3 +5,16 @@
 ## Sequence diagram 
 
 ![SEQUENCE DIAGRAM](https://user-images.githubusercontent.com/54506619/156779277-0d1c6cf8-660f-477e-ba5a-adcdfc3f174e.png)
+
+## Concept A
+![IMG_20220304_235922__01__01](https://user-images.githubusercontent.com/54434284/156867463-9f5395df-4fe7-48c4-ad80-e0f64dad7fc9.jpg)
+
+## Concept B
+![IMG_20220305_005928](https://user-images.githubusercontent.com/54434284/156867476-f66c8ad7-91e0-44a2-9a22-9df42fdadee2.jpg)
+
+## Concept C
+![IMG_20220305_005949](https://user-images.githubusercontent.com/54434284/156867481-7829dc92-5cbf-49a3-92c3-ed1bd9cc1cf6.jpg)
+
+## Concept D
+![IMG_20220305_012555](https://user-images.githubusercontent.com/54434284/156867486-cc6bd03e-7047-43c1-8570-2b36b34ab13c.jpg)
+
