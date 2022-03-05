@@ -18,7 +18,8 @@
 ## Concept D
 ![IMG_20220305_012555](https://user-images.githubusercontent.com/54434284/156867486-cc6bd03e-7047-43c1-8570-2b36b34ab13c.jpg)
 
-## Concept e
-![IMG_20220304_235936__01](https://user-images.githubusercontent.com/54434284/156867486-cc6bd03e-7047-43c1-8570-2b36b34ab13c.jpg)
+## Concept E
+![IMG_20220304_235936__01](https://user-images.githubusercontent.com/54434284/156867758-ded22181-e4e9-4bd6-94ca-2c30e9f092a2.jpg)
+
 
 
