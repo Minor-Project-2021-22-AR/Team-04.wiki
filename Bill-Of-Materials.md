@@ -12,8 +12,7 @@
 | 10 | LED | Indication | 2 | 50/- |
 | 11 | Power switch | Operation | 1 | 25/- |
 | 12 | Payload area(Acrylic) | - | 1 | 200/- |
-| 13 | Housing for battery and microcontroller(Foam sheet) | - | 1 | 200/-
- |
+| 13 | Housing for battery and microcontroller(Foam sheet) | - | 1 | 200/-|
 | 14 | HC-05 Bluetooth Module | Communication | 1 | 1500/- |
 | 15 | Gyroscope mpu6050 | Maintaining Balance | 1 | 220/- |
 | 16 | Load Sensor | Weight Calculation | 1 | 200/- |
