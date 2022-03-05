@@ -21,5 +21,23 @@
 ## Concept E
 ![IMG_20220304_235936__01](https://user-images.githubusercontent.com/54434284/156867758-ded22181-e4e9-4bd6-94ca-2c30e9f092a2.jpg)
 
+## Bill of Materials
+
+| Part Name | Quantity |
+| --- | --- |
+| Microcontroller | 1 |
+| Wheels | 2 |
+| DC motors | 2 |
+| Ultrasonic sensor | 1 |
+| Nuts and bolts | 12(approx.) |
+| Support base | 1 |
+| Support frame | 4 |
+| Battery | 1 |
+| Wires | 3m(approx.) |
+| LED | 2 |
+| Power switch | 1 |
+| Payload area(Acrylic) | 1 |
+| Housing for battery and microcontroller(Foam sheet) | 1 |
+
 
 
